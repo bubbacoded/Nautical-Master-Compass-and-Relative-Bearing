@@ -1,9 +1,11 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
+import { Anchor } from 'lucide-react';
 import { CompassRose } from './components/CompassRose';
 import { ControlPanel } from './components/ControlPanel';
 import { COMPASS_POINTS, RELATIVE_POINTS } from './constants';
 import { CompassPoint, GameState, GameStats, GameMode, GameType } from './types';
-import { Anchor } from 'lucide-react';
+
+// Standalone Application - No External Services
 
 const GLOBAL_GAME_DURATION_MS = 60000; // 60 seconds for Practice/Timed
 const EXAM_QUESTION_DURATION_MS = 15000; // 15 seconds per question for Exam
